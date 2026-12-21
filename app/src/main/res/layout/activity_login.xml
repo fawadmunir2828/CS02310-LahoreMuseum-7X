@@ -3,7 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#FBF8F3"
-    android:fillViewport="true">
+    >
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -14,8 +14,6 @@
             android:layout_width="198dp"
             android:layout_height="178dp"
             android:layout_gravity="center"
-            android:importantForAccessibility="no"
-            android:scaleType="fitXY"
             android:src="@drawable/lahore_museum_icon" />
 
         <LinearLayout

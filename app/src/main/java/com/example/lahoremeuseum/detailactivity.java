@@ -24,7 +24,6 @@ public class detailactivity extends AppCompatActivity {
     private TextView tvDescription;
     private Button btnBookmark;
     private Button btnMap;
-
     private artifacts artifact;
     private bookmarkstore bookmarkStore;
     private FirebaseFirestore firestore;

@@ -17,7 +17,6 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-        <!-- Artifact title (Java fills it in) -->
         <TextView
             android:id="@+id/tvTitle"
             android:layout_width="wrap_content"
@@ -25,7 +24,6 @@
             android:textSize="18sp"
             android:textStyle="bold" />
 
-        <!-- Artifact era (Java fills it in) -->
         <TextView
             android:id="@+id/tvEra"
             android:layout_width="wrap_content"

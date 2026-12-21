@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Root: ScrollView because the description can be long -->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -12,7 +11,6 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-        <!-- Artifact picture (online image via Glide, or the local logo) -->
         <ImageView
             android:id="@+id/ivArtifact"
             android:layout_width="match_parent"
@@ -42,7 +40,6 @@
             android:layout_height="wrap_content"
             android:textSize="16sp" />
 
-        <!-- two buttons: bookmark, map -->
         <Button
             android:id="@+id/btnBookmark"
             android:layout_width="match_parent"
